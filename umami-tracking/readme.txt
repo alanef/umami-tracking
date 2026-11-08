@@ -62,7 +62,7 @@ You can find your Website ID in your Umami account under the settings for your w
 * Fixed self-exclusion floating button to hide for logged-out users when tracking is OFF
 * Added debug logging using console.debug instead of console.log
 * Improved settings descriptions for clarity
-* Fixed PHPCS security warnings
+* Improved security
 
 = 1.1.0 =
 * Added custom tracker URL setting for self-hosted Umami instances
@@ -88,7 +88,7 @@ You can find your Website ID in your Umami account under the settings for your w
 * Updated build process to match other plugins
 
 = 1.0.1 =
-* Fixed script injection using wp_enqueue_script with script_loader_tag filter
+* The tracking script is now added with wp_enqueue_script and the script_loader_tag filter
 * Added defer attribute and data-website-id to tracking script
 * Updated WordPress compatibility to 6.8
 * Added language POT file
