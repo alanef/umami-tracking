@@ -1,8 +1,8 @@
 # Tests Passed: 1.3.0
 
-**Date:** 2026-10-25T14:46:59Z
-**Commit:** 3c013f76d60030524031f5688f6c8fb92a346099
-**Tracked changes at run time:** 0
+**Date:** 2026-11-08T11:31:09Z
+**Commit:** b487205c5b98c80664ffb757297de1d6ef1648ec
+**Tracked changes at run time:** 1
 
 | Gate | Result |
 |---|---|
@@ -12,10 +12,9 @@
 | version consistency | pass |
 | build (composer run build) | pass |
 | Plugin Check | not run locally (no plugin-check script); CI runs it on the built zip |
-| PHPUnit (npm test) | pass |
+| PHPUnit (npm test) | SKIPPED: wp-env not running (--no-wp-env); CI tests job is the gate |
 
 PHPUnit summaries:
 
-    OK (35 tests, 70 assertions)
 
 Full output: tests.log (not committed).
